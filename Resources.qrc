@@ -1,0 +1,31 @@
+<RCC>
+  <qresource>
+    <file>Image/save-64.png</file>
+    <file>Image/save-as-64.png</file>
+    <file>Image/accept-database-64_blue.png</file>
+    <file>Image/add-database-64_blue.png</file>
+    <file>Image/database-2-64_blue.png</file>
+    <file>Image/data-configuration-64_ble.png</file>
+    <file>Image/data-encryption-64_blue.png</file>
+    <file>Image/accept-database-64.png</file>
+    <file>Image/database-2-64.png</file>
+    <file>Image/data-configuration-64.png</file>
+    <file>Image/data-encryption-64.png</file>
+    <file>Image/add-database-128.png</file>
+    <file>Image/database_preprocessing.png</file>
+    <file>Image/add.png</file>
+    <file>Image/dashboard.png</file>
+    <file>Image/dashboard_white.png</file>
+    <file>Image/data_Transformation.png</file>
+    <file>Image/data_Transformation_White.png</file>
+    <file>Image/data-cleaning.png</file>
+    <file>Image/data-cleaning_White.png</file>
+    <file>Image/eda.png</file>
+    <file>Image/eda_White.png</file>
+    <file>Image/exploration.png</file>
+    <file>Image/exploration_White.png</file>
+    <file>Image/menu.png</file>
+    <file>Image/settings.png</file>
+    <file>Image/settings_white.png</file>
+  </qresource>
+</RCC>
